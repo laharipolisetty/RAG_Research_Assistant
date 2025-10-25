@@ -1,0 +1,11 @@
+streamlit
+faiss-cpu
+sentence-transformers
+openai
+PyPDF2
+reportlab
+numpy
+pdf2image
+pytesseract
+Pillow
+tqdm
